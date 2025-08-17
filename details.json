@@ -1,0 +1,75 @@
+{
+  "descricao": {
+    "titulo": "EcoPulse",
+    "introducao": "A Plataforma que Transforma Seus Hábitos em Impacto Positivo. Reduza sua pegada de carbono sem mudar seu estilo de vida. EcoPulse é um serviço digital que conecta suas escolhas do dia a dia (como transporte, alimentação e consumo de energia) com ações ambientais reais. Usando inteligência artificial e APIs integradas com apps que você já usa, como Google Maps, iFood, Uber e outros, o EcoPulse analisa suas rotinas e:",
+    "itens": [
+      "Conecte seus apps favoritos",
+      "Receba seu EcoScore",
+      "Transforme impacto em ação",
+      "Compartilhe sua jornada"
+    ]
+  },
+  "comentarios": [
+    {
+      "texto": "Nunca imaginei que fosse tão fácil fazer diferença. Só conectei meus apps e pronto: já estou ajudando a reflorestar a Amazônia!",
+      "autor": "Camila F.",
+      "estrelas": 5
+    },
+    {
+      "texto": "Transformei meu impacto em pontos, ganhei desconto no cinema e ainda ajudei uma ONG local.",
+      "autor": "Rodrigo M.",
+      "estrelas": 4
+    },
+    {
+      "texto": "Adoro ver meu progresso semanal e competir com meus amigos. É tipo um jogo… só que salvando o planeta!",
+      "autor": "Lívia T.",
+      "estrelas": 5
+    }
+  ],
+  "planos": [
+    {
+      "nome": "Plano Raiz — Gratuito",
+      "descricao": "Ideal para iniciantes.",
+      "itens": [
+        "Acesso ao EcoScore básico",
+        "Sugestões sustentáveis",
+        "Relatórios mensais",
+        "Desafios e ranking"
+      ]
+    },
+    {
+      "nome": "Plano Folha — R$ 19/mês",
+      "descricao": "Mais praticidade e impacto real.",
+      "itens": [
+        "Tudo do plano Raiz",
+        "Compensação automática",
+        "Plantio de 2 árvores/mês",
+        "Cupons e parcerias"
+      ]
+    },
+    {
+      "nome": "Plano Floresta — R$ 49/mês",
+      "descricao": "Para quem quer liderar a mudança.",
+      "itens": [
+        "Todos os benefícios anteriores",
+        "Impacto triplo: compensação, educação e doação",
+        "Projetos com acompanhamento em tempo real",
+        "Mentoria ambiental mensal"
+      ]
+    }
+  ],
+  "faq": [
+    {
+      "pergunta": "Como o EcoPulse calcula meu impacto?",
+      "resposta": "Usamos dados dos apps conectados e modelos reconhecidos de cálculo de emissões para estimar sua pegada de carbono."
+    },
+    {
+      "pergunta": "Preciso pagar para usar?",
+      "resposta": "Temos um plano gratuito com recursos essenciais. Planos pagos oferecem mais comodidades e impacto ampliado."
+    },
+    {
+      "pergunta": "Minhas ações realmente fazem diferença?",
+      "resposta": "Sim! Todas as compensações são ligadas a projetos reais, com impacto rastreável e transparente."
+    }
+  ]
+}
